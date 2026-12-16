@@ -1,7 +1,5 @@
 # 🔧 ANN & XAI Project — Predictive Maintenance System
 
-**Course:** Machine Vision — Spring Term 2026  
-**Department:** Mechatronics Department — Team 2  
 **Dataset:** [AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset) (UCI Machine Learning Repository)  
 **Task:** Binary & Multi-Class Machine Failure Classification with Explainable AI (SHAP & LIME)
 
